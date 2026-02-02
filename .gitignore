@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+config/cloud_config.json
+*.log
+.env

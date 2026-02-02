@@ -1,0 +1,6 @@
+{
+    "health_check_interval": 10,
+    "latency_threshold_ms": 600,
+    "fallback_strategy": "round_robin",
+    "logging_level": "INFO"
+}
